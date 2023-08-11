@@ -26,6 +26,6 @@ The following are the endpoints exposed as part of the Tasty Shopper application
 ## ShoppingList
 
 * View Shopping List - GET `/shoppingList/:userId`
-* Add Items(Recipes to Shopping List - POST `/shoppingList`
+* Add Items(Recipes to Shopping List - PUT `/shoppingList`
 * Remove Item from Shopping List - DELETE `/shoppingList/:recipeId`
-* Clear the Shopping List - DELETE /shoppingList
+* Clear the Shopping List - DELETE `/shoppingList`
