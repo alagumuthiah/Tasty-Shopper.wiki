@@ -1,3 +1,6 @@
+
+![2D4ACC0A-A0F8-4DB5-9E3F-1146BBA3F3FC_1_201_a](https://github.com/alagumuthiah/Tasty-Shopper/assets/57620699/2b4d9429-bbe9-4964-ab52-a4d96cebc0ec)
+
 ## Users 
 
 | Column Name    | DataType      | Constraints      |
@@ -23,7 +26,7 @@
 | servings    | INTEGER   | NOT NULL     |
 | isPublic    | BOOLEAN   | NOT NULL     |
 | instruction | VAR CHAR[]|              |
-| isPublic    | BOOLEAN   | NOT NULL     |
+| image       | VAR CHAR   | NOT NULL     |
 
 
 - `userId` references `Users` table
